@@ -5,13 +5,7 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="1f1dd589-927b-4ea2-8772-c31a7ada311e" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.idea/ceng1009_lab.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/week5/week5.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/week4/week4.py" beforeDir="false" afterPath="$PROJECT_DIR$/week4/week4.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -28,6 +22,68 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0002563341280382" />
+      <entry key="MS500" value="1.2345474298847101" />
+      <entry key="S2" value="2.5089421343330796" />
+      <entry key="S5" value="3.9259477499914692" />
+      <entry key="S10" value="5.665269704994654" />
+      <entry key="S30" value="13.401634282562826" />
+      <entry key="S60" value="24.3261003885218" />
+      <entry key="M2" value="38.75548180128502" />
+      <entry key="M5" value="56.05352321526847" />
+      <entry key="M10" value="72.05872156052823" />
+      <entry key="M15" value="89.67667975088672" />
+      <entry key="M30" value="135.36025880761258" />
+      <entry key="H1" value="183.84887928751104" />
+      <entry key="H2" value="220.07826046821174" />
+      <entry key="H4" value="242.35493899040046" />
+      <entry key="D1" value="263.4701365983484" />
+      <entry key="W1" value="267.34630926811457" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="3.296079241059087E-73" />
+      <entry key="MS500" value="3.1885962338665067E-15" />
+      <entry key="S2" value="2.3762924173785112E-4" />
+      <entry key="S5" value="0.03551077040098477" />
+      <entry key="S10" value="0.18857068629281093" />
+      <entry key="S30" value="0.6487615261909335" />
+      <entry key="S60" value="1.1424967202929697" />
+      <entry key="M2" value="1.7462463382665228" />
+      <entry key="M5" value="2.415726888753531" />
+      <entry key="M10" value="3.118002020022576" />
+      <entry key="M15" value="3.928756982715681" />
+      <entry key="M30" value="6.012089109806314" />
+      <entry key="H1" value="8.205422834846377" />
+      <entry key="H2" value="9.839853129004505" />
+      <entry key="H4" value="10.84411430823155" />
+      <entry key="D1" value="11.795832843734242" />
+      <entry key="W1" value="11.970537230533786" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.9077469946803246" />
+      <entry key="MS500" value="1.2096825885207256" />
+      <entry key="S2" value="2.467727380450252" />
+      <entry key="S5" value="3.883397726054439" />
+      <entry key="S10" value="5.769125294037128" />
+      <entry key="S30" value="13.948385676752585" />
+      <entry key="S60" value="25.35648583648317" />
+      <entry key="M2" value="40.40661157630428" />
+      <entry key="M5" value="58.41377814380363" />
+      <entry key="M10" value="75.14087826647098" />
+      <entry key="M15" value="93.57540367672667" />
+      <entry key="M30" value="141.3493016771076" />
+      <entry key="H1" value="192.03850314444063" />
+      <entry key="H2" value="229.9086146924993" />
+      <entry key="H4" value="253.19381183447462" />
+      <entry key="D1" value="275.265018110589" />
+      <entry key="W1" value="279.3167085546945" />
+    </decayedShown>
+  </component>
+  <component name="ProblemsViewState">
+    <option name="selectedTabId" value="ProjectErrors" />
+  </component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 6,
   &quot;fromUser&quot;: false
@@ -41,6 +97,8 @@
   "keyToString": {
     "ASKED_SHARE_PROJECT_CONFIGURATION_FILES": "true",
     "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python.contextlib.executor": "Debug",
+    "Python.week15.executor": "Run",
     "Python.week4.executor": "Run",
     "Python.week5.executor": "Run",
     "RunOnceActivity.ShowReadmeOnStart": "true",
@@ -48,38 +106,18 @@
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
     "SHARE_PROJECT_CONFIGURATION_FILES": "true",
     "codeWithMe.voiceChat.enabledByDefault": "false",
-    "git-widget-placeholder": "main",
+    "git-widget-placeholder": "try-except",
     "last_opened_file_path": "/home/student/ceng1009_lab",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
     "nodejs_package_manager_path": "npm",
     "python.packages.toolwindow.project.migrated.to.right.top.v2": "true",
     "settings.editor.selected.configurable": "com.jetbrains.python.configuration.PyActiveSdkModuleConfigurable"
   }
 }]]></component>
-  <component name="RunManager" selected="Python.week5">
-    <configuration default="true" type="PythonConfigurationType" factoryName="Python">
-      <module name="ceng1009_lab" />
-      <option name="ENV_FILES" value="" />
-      <option name="INTERPRETER_OPTIONS" value="" />
-      <option name="PARENT_ENVS" value="true" />
-      <envs>
-        <env name="PYTHONUNBUFFERED" value="1" />
-      </envs>
-      <option name="SDK_HOME" value="" />
-      <option name="WORKING_DIRECTORY" value="" />
-      <option name="IS_MODULE_SDK" value="false" />
-      <option name="ADD_CONTENT_ROOTS" value="true" />
-      <option name="ADD_SOURCE_ROOTS" value="true" />
-      <option name="DEBUG_JUST_MY_CODE" value="false" />
-      <option name="RUN_TOOL" value="" />
-      <option name="SCRIPT_NAME" value="" />
-      <option name="PARAMETERS" value="" />
-      <option name="SHOW_COMMAND_LINE" value="false" />
-      <option name="EMULATE_TERMINAL" value="false" />
-      <option name="MODULE_MODE" value="false" />
-      <option name="REDIRECT_INPUT" value="false" />
-      <option name="INPUT_FILE" value="" />
-      <method v="2" />
-    </configuration>
+  <component name="RunManager">
     <configuration name="week4" type="PythonConfigurationType" factoryName="Python" nameIsGenerated="true">
       <module name="ceng1009_lab" />
       <option name="ENV_FILES" value="" />
@@ -93,8 +131,8 @@
       <option name="IS_MODULE_SDK" value="true" />
       <option name="ADD_CONTENT_ROOTS" value="true" />
       <option name="ADD_SOURCE_ROOTS" value="true" />
-      <option name="DEBUG_JUST_MY_CODE" value="false" />
       <option name="RUN_TOOL" value="" />
+      <option name="RUN_AS_SCRIPT" value="" />
       <option name="SCRIPT_NAME" value="$PROJECT_DIR$/week4/week4.py" />
       <option name="PARAMETERS" value="" />
       <option name="SHOW_COMMAND_LINE" value="false" />
@@ -117,8 +155,8 @@
       <option name="IS_MODULE_SDK" value="true" />
       <option name="ADD_CONTENT_ROOTS" value="true" />
       <option name="ADD_SOURCE_ROOTS" value="true" />
-      <option name="DEBUG_JUST_MY_CODE" value="false" />
       <option name="RUN_TOOL" value="" />
+      <option name="RUN_AS_SCRIPT" value="" />
       <option name="SCRIPT_NAME" value="$PROJECT_DIR$/week5/week5.py" />
       <option name="PARAMETERS" value="" />
       <option name="SHOW_COMMAND_LINE" value="false" />
@@ -126,58 +164,6 @@
       <option name="MODULE_MODE" value="false" />
       <option name="REDIRECT_INPUT" value="false" />
       <option name="INPUT_FILE" value="" />
-      <method v="2" />
-    </configuration>
-    <configuration default="true" type="Tox" factoryName="Tox">
-      <module name="ceng1009_lab" />
-      <option name="ENV_FILES" value="" />
-      <option name="INTERPRETER_OPTIONS" value="" />
-      <option name="PARENT_ENVS" value="true" />
-      <option name="SDK_HOME" value="" />
-      <option name="WORKING_DIRECTORY" value="" />
-      <option name="IS_MODULE_SDK" value="false" />
-      <option name="ADD_CONTENT_ROOTS" value="true" />
-      <option name="ADD_SOURCE_ROOTS" value="true" />
-      <option name="DEBUG_JUST_MY_CODE" value="false" />
-      <option name="RUN_TOOL" value="" />
-      <method v="2" />
-    </configuration>
-    <configuration default="true" type="docs" factoryName="Docutils task">
-      <module name="ceng1009_lab" />
-      <option name="ENV_FILES" value="" />
-      <option name="INTERPRETER_OPTIONS" value="" />
-      <option name="PARENT_ENVS" value="true" />
-      <option name="SDK_HOME" value="" />
-      <option name="WORKING_DIRECTORY" value="" />
-      <option name="IS_MODULE_SDK" value="false" />
-      <option name="ADD_CONTENT_ROOTS" value="true" />
-      <option name="ADD_SOURCE_ROOTS" value="true" />
-      <option name="DEBUG_JUST_MY_CODE" value="false" />
-      <option name="RUN_TOOL" value="" />
-      <option name="docutils_input_file" value="" />
-      <option name="docutils_output_file" value="" />
-      <option name="docutils_params" value="" />
-      <option name="docutils_task" value="" />
-      <option name="docutils_open_in_browser" value="false" />
-      <method v="2" />
-    </configuration>
-    <configuration default="true" type="docs" factoryName="Sphinx task">
-      <module name="ceng1009_lab" />
-      <option name="ENV_FILES" value="" />
-      <option name="INTERPRETER_OPTIONS" value="" />
-      <option name="PARENT_ENVS" value="true" />
-      <option name="SDK_HOME" value="" />
-      <option name="WORKING_DIRECTORY" value="" />
-      <option name="IS_MODULE_SDK" value="false" />
-      <option name="ADD_CONTENT_ROOTS" value="true" />
-      <option name="ADD_SOURCE_ROOTS" value="true" />
-      <option name="DEBUG_JUST_MY_CODE" value="false" />
-      <option name="RUN_TOOL" value="" />
-      <option name="docutils_input_file" value="" />
-      <option name="docutils_output_file" value="" />
-      <option name="docutils_params" value="" />
-      <option name="docutils_task" value="" />
-      <option name="docutils_open_in_browser" value="false" />
       <method v="2" />
     </configuration>
     <recent_temporary>
@@ -189,7 +175,7 @@
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
-        <option value="bundled-python-sdk-73a66231627c-5bd6d13a2a75-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-262.10968.92" />
+        <option value="bundled-python-sdk-a73a50669f77-05d4fc6e3bdb-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-263.9005.85" />
       </set>
     </attachedChunks>
   </component>
